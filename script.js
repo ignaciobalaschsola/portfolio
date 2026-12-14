@@ -200,10 +200,10 @@
 
   /* ------------------------------------------------------------ 2. desk */
   /* ≥1100px with JS: the objects sit at fixed places on a 1440×2160 artboard scaled to the window (a knolled grid:
-     CV + photo | the two write-ups | three letters | six work-rights cards). With a mouse, pick one up; on release it
+     CV + photo | the two write-ups | three letters | six what's-next cards). With a mouse, pick one up; on release it
      springs back to its place, so the desk is always composed. A press that moves under 5px is a click and opens the
      PDF, which every document is anyway: a real <a> you can tab to and press Enter on (for a letter, the envelope is
-     the <a> and the referee's own links sit under it). The work-rights cards are plain text in a list, not links.
+     the <a> and the referee's own links sit under it). The what's-next cards are plain text in a list, not links.
      Narrower, the same groups stack (CSS only). */
   (function desk() {
     const desk = document.querySelector('.desk');

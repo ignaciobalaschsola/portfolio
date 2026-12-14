@@ -166,13 +166,12 @@ button{font:inherit;color:inherit}
   font:400 8.5px/11px "IBM Plex Mono",monospace;color:rgba(0,47,167,.7);text-align:center}
 .pm::after{content:"";position:absolute;left:58px;top:22px;width:62px;height:16px;border-top:1.2px solid rgba(0,47,167,.45);border-bottom:1.2px solid rgba(0,47,167,.45)}
 
-/* ready to work in Sweden: six cards the size of a bank card, knolled in the letters' three columns. They are drawn
-   like the real thing, so they belong to the desk's world of real objects (paper, envelopes, plastic covers) and do not
-   read as web tiles: who issued it printed small along the top over a hairline (EUROPEAN UNION, SVERIGE, ESPAÑA), a
-   framed window on the left where a photo would be, holding a line icon in his pen, and the fact beside it in serif with
-   a plain-words gloss in mono. The plastic gets the same light streak as the bound reports' clear covers, and two faint
-   rings of fine lines like the security print on a real card. Words only, on purpose: no document image and no number
-   ever goes here. Example: the EU card reads EUROPEAN UNION / [briefcase] / EU citizen / Free to work in Sweden. */
+/* what's next: six cards the size of a bank card, knolled in the letters' three columns. They are drawn like a real
+   card, so they belong to the desk's world of real objects (paper, envelopes, plastic covers) and do not read as web
+   tiles: a small heading printed along the top over a hairline (NOW, SUMMER 2027, LONG TERM), a framed window on the
+   left holding a line icon in his pen, and the fact beside it in serif with a plain-words gloss in mono. The plastic
+   gets the same light streak as the bound reports' clear covers, and two faint rings of fine lines like the security
+   print on a real card. Words only. Example: NOW / [mountains] / Building Wildertrips / My startup, at ... */
 /* the group opens like a second spread: after a long pause, its name in About's large type (not the small grey label),
    so the gap above reads as a chapter break and not as an empty desk */
 .rights .label{font-size:clamp(26px,3.3vw,48px);line-height:1.1;letter-spacing:-.025em;color:var(--ink)}
